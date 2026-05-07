@@ -1,1 +1,2 @@
-# ...file content will be uploaded...
+streamlit
+azure-cognitiveservices-speech
