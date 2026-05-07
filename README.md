@@ -1,2 +1,1 @@
-# azure-speech-demo
-Demo project for Azure Speech translation with Streamlit
+# ...file content will be uploaded...
